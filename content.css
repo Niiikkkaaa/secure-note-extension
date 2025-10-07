@@ -1,0 +1,23 @@
+#secure-notes-button {
+  position: fixed;
+  bottom: 50px;
+  right: 50px;
+  background-color: #0A6CFF;
+  color: white;
+  font-size: 24px;
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 50px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+#secure-notes-button:hover {
+  background-color: #065FCC;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: .2s;
+}
